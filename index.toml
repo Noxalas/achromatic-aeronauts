@@ -14,7 +14,7 @@ hash = "6003299fd97cb6b383ca3df88a2a676c565585799b1e14bb2987617ee189c7c2"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "0c475cd2f8b5e94b9fdc5a06bf01a6941f65e77c10fc5761ca91d7f17b25e275"
+hash = "df3f4efd73f439d693619624140e8c519243ccc29ce6a93cd85dad2f545f5433"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -690,7 +690,7 @@ hash = "819a18aa3a6b8754908d837443ef166b6c20a48c7348991c1f53b9605a41f08e"
 
 [[files]]
 file = "config/emi.css"
-hash = "b2fefce8b997851759990d1ec0c71d4be631e435857eb7b19516e4806986ac34"
+hash = "6c5b6592f4c13d0fc42546abe6f482edc20752d828e355dbd24d1f93bab9ae56"
 
 [[files]]
 file = "config/entity_model_features.json"
@@ -1218,7 +1218,7 @@ hash = "2501e9286b81f9f50b8bae0975f3e1057843a0179f2a38387244ccac571b795f"
 
 [[files]]
 file = "config/remi/remi.json"
-hash = "22463506b52e7eb864c7e8487dbeedde4d26c43f5e31aecec18547221804b294"
+hash = "fa20b9a186f737cd74f3933484eb15f35605ec162b275ca1d1988d9e8d32af59"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -1417,14 +1417,6 @@ file = "config/spark/tmp-client/about.txt"
 hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
 
 [[files]]
-file = "config/spark/tmp-client/spark-27165059eafdd-libasyncProfiler.so.tmp"
-hash = "63311a249bcd85288de44a98274525058f1215f812c02d1adef07e5eee96ad7a"
-
-[[files]]
-file = "config/spark/tmp-client/spark-27244952bea33-profile-data.jfr.tmp"
-hash = "35b20c20eb5b2aa0c8f5593c37da1589bd1f10a55e37f0c90994d6406e745ac2"
-
-[[files]]
 file = "config/spark/tmp/about.txt"
 hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
 
@@ -1586,7 +1578,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "fb3c8fb6e39ce85e7ef66f142f61a031fcade12dbfef5932b6af0f236c386102"
+hash = "1b30b88c89417a2239f1e9255e92d0d63f2e5d77909b4f29d182669284fc43ce"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -1654,7 +1646,7 @@ hash = "4fb3295c86b7949037955aaf15f09f0daad1b436b7c2316f6b38ccb603b089b8"
 
 [[files]]
 file = "custom-jars/achromatic_aeronauts-0.0.3.jar"
-hash = "139931fc5c7060bacdfecf9cd4e2235d7d514b20a88eabf051fa06d930369454"
+hash = "7b71aa3742b219b9acb195618fd2c49d893ba47f3f7b546b102e11abfb089b0f"
 
 [[files]]
 file = "custom-jars/nametaginteraction-1.0.0.jar"
@@ -2074,7 +2066,7 @@ hash = "a348b8f4c4a751f9ce7a311b1007a0cfc52d9d77d5bbf4369092bab697e17768"
 
 [[files]]
 file = "kubejs/server_scripts/gameplay/aero.js"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "5257bbed2a4cd518c8bbe57da4b91418f1c5a9824830ee40a561d663ca76c843"
 
 [[files]]
 file = "kubejs/server_scripts/gameplay/block_behaviour.js"
@@ -2090,7 +2082,7 @@ hash = "111bb640bb2572369d0fd9d060684c8f0344b26a01fcf313aa39792e06478638"
 
 [[files]]
 file = "kubejs/server_scripts/gameplay/offgrid.js"
-hash = "2be0bd023d7bcdd5b3c309300b8763e036d7cb5386a1b90f308923ae6e6b8d37"
+hash = "2e78829589681b5a35175cffae55a8a31419fc429640873e990e56901b23c078"
 
 [[files]]
 file = "kubejs/server_scripts/general/bone_drops.js"
@@ -2106,11 +2098,31 @@ hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
 [[files]]
 file = "kubejs/server_scripts/misc.js"
-hash = "f5861ed660fede2717578f564cda5e2fa2d48b7954aaed7af2e8e4900bd3bb22"
+hash = "9309784bbc1bdee1344e95d68d1d2f81ad6e4e0cbc241c552ff1e5cef1ba190e"
+
+[[files]]
+file = "kubejs/server_scripts/progression/armor.js"
+hash = "a5b7523c75c030bace86ef304ab33ded37a7ee0c615333888c2ca4e458bab93a"
+
+[[files]]
+file = "kubejs/server_scripts/progression/bronze.js"
+hash = "04d02200c2d683e7315d093d03d407d5cd9154c1e0469e4f2fefd0d4de3b33b8"
 
 [[files]]
 file = "kubejs/server_scripts/progression/common_metals.js"
-hash = "d464695b90a7649718b1823e3010e1adc11de9ab4f67b9d25b667090cf08941d"
+hash = "02b55f9c4adec124445506eee6fdb37d9fd39da2147a2535b5aef61127e935bb"
+
+[[files]]
+file = "kubejs/server_scripts/progression/lead.js"
+hash = "2abc1775e0c1cd2eef771f5ad67fddec9da8ab3e835f6776458c2bffaa88d089"
+
+[[files]]
+file = "kubejs/server_scripts/progression/magnets.js"
+hash = "22a2aa241bd2f77c3e774696bbf29fac4593532ef7a70e401f546b82826f0266"
+
+[[files]]
+file = "kubejs/server_scripts/progression/melting.js"
+hash = "87ec46d1085325bdc88d46377e889ba80a95ea7d357170fdb3995f68e90da2cc"
 
 [[files]]
 file = "kubejs/server_scripts/progression/metallurgy.js"
@@ -2138,11 +2150,23 @@ hash = "7d47482cb34874b33cf9b5742219e6d6231ad77c4195978a3d75f8aa1a622fe8"
 
 [[files]]
 file = "kubejs/server_scripts/tech/create.js"
-hash = "24745f6337e6c168eadcba5e54082d71200876f1d3700c24b99f04a138ac9a21"
+hash = "347062eb89efa6fe023beb77f2494708e037ba8956b27a2ab09fca14555b1305"
+
+[[files]]
+file = "kubejs/server_scripts/tech/photography.js"
+hash = "15c7f26e1f64af7d7c6a959180413fb1f40d1f19527f28b008a1700a4aae34a5"
+
+[[files]]
+file = "kubejs/server_scripts/tech/rails.js"
+hash = "02f18eebebaabaeab9c807705cdcc82145b5200ea6694ea01c10d16fd68e7be3"
+
+[[files]]
+file = "kubejs/server_scripts/tech/treated_wood_and_casings.js"
+hash = "794c4ff5bb0a5315c4527cef0a9279cbf723af9871e913598b6b0417cae32abc"
 
 [[files]]
 file = "kubejs/startup_scripts/_globals.js"
-hash = "42e3b613c40721525bd95eb43ee9040cb772ef5f9552edf1caa53a735a918aa8"
+hash = "30179a5f90102cb67bccce552eec90a4f6203f87ee8682c090b11be7b473bd69"
 
 [[files]]
 file = "kubejs/startup_scripts/registry.js"
