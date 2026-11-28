@@ -12,7 +12,7 @@ ServerEvents.recipes((event) => {
     global.reshaped(event, `8x ${pair[0]}`, ["RXR", "RSR", "RIR"], {
       R: "iron_nugget",
       S: "stick",
-      X: "achro:redstone_circuit",
+      X: "achromatic_aeronauts:redstone_circuit",
       I: pair[1],
     });
   });

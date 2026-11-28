@@ -23,6 +23,6 @@ ServerEvents.recipes((event) => {
 
 LootJS.modifiers((event) => {
   ["iron_ore", "deepslate_iron_ore"].forEach((ore) => {
-    event.addBlockModifier(ore).randomChance(0.05).replaceLoot("raw_iron", LootEntry.of("spelunkery:magnetite_chunk", [1]));
+    event.addBlockModifier(ore).randomChance(0.05).replaceLoot("raw_iron", LootEntry.of("spelunkery:raw_magnetite", [1]));
   });
 });

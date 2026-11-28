@@ -158,8 +158,10 @@ ServerEvents.recipes((event) => {
         "achromatic_aeronauts:wax",
     ], "create:super_glue", 100, 0.3);
     global.cooking(event, [
-        "achromatic_aeronauts:grume",
-        "achromatic_aeronauts:grume",
+        // "achromatic_aeronauts:grume",
+        // "achromatic_aeronauts:grume",
+        "honeycomb",
+        "honeycomb",
         "achromatic_aeronauts:bone_ash",
         "achromatic_aeronauts:bone_ash",
         "achromatic_aeronauts:wax",
@@ -181,7 +183,7 @@ ServerEvents.recipes((event) => {
 
     global.reshaped(event, "simulated:docking_connector", ["ITI", "TRC", "ITI"], {
         R: "achromatic_aeronauts:redstone_circuit",
-        C: "achromatic_aeronauts:magnetite",
+        C: "spelunkery:raw_magnetite",
         T: "achromatic_aeronauts:iridium_ingot",
         I: "create:brass_casing",
     });
@@ -268,7 +270,7 @@ ServerEvents.recipes((event) => {
         I: "iron_ingot",
     });
     global.reshaped(event, "2x simulated:copper_handle", ["NIN", "N N"], {
-        N: "achromatic_aeronauts:copper_nugget",
+        N: "create:copper_nugget",
         I: "copper_ingot",
     });
 

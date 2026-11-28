@@ -1185,10 +1185,6 @@ file = "config/reliable_remover/mods/supplementaries.json"
 hash = "6c69039e428dd3b39d2f29c5985f8732155ad2316b404b8dc655edf472397c92"
 
 [[files]]
-file = "config/reliable_remover/removed_items.json"
-hash = "73ddca93c5214c75d78a89ff1fcbd7e4e058343b4f4453f7b94fd23743a13508"
-
-[[files]]
 file = "config/reliable_replacer.json"
 hash = "a00f8989263fdd1042b8395f928b2af38a52480666d3d97508c3f0a70fcdaad4"
 
@@ -2018,7 +2014,7 @@ hash = "2abc1775e0c1cd2eef771f5ad67fddec9da8ab3e835f6776458c2bffaa88d089"
 
 [[files]]
 file = "kubejs/server_scripts/progression/magnets.js"
-hash = "22a2aa241bd2f77c3e774696bbf29fac4593532ef7a70e401f546b82826f0266"
+hash = "8622b2bcfbfc278b7b4d9f8a0663697c038570c153a582ef2fdbf88a847d5ad3"
 
 [[files]]
 file = "kubejs/server_scripts/progression/melting.js"
@@ -2050,7 +2046,7 @@ hash = "7d47482cb34874b33cf9b5742219e6d6231ad77c4195978a3d75f8aa1a622fe8"
 
 [[files]]
 file = "kubejs/server_scripts/tech/create.js"
-hash = "882454f3c51c381efbfb71ae18cdac23a23fdafeba58a99a234631c2bb0e2be2"
+hash = "7a86557b6860d60ab1b9a09f7b18bdc74c16641f863bb5b5ef94e130d12f17cd"
 
 [[files]]
 file = "kubejs/server_scripts/tech/photography.js"
@@ -2058,7 +2054,7 @@ hash = "15c7f26e1f64af7d7c6a959180413fb1f40d1f19527f28b008a1700a4aae34a5"
 
 [[files]]
 file = "kubejs/server_scripts/tech/rails.js"
-hash = "02f18eebebaabaeab9c807705cdcc82145b5200ea6694ea01c10d16fd68e7be3"
+hash = "9a9da8a668ff4b4f984794952ca3d5175b6a8ccb910dae757a308e4adfe20192"
 
 [[files]]
 file = "kubejs/server_scripts/tech/treated_wood_and_casings.js"
