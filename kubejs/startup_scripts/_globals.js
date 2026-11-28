@@ -170,7 +170,9 @@ global.kilnBaking = (event, input, result, count) => {
 //     });
 // };
 
-global.forging = (event, ingredients, result, count, options = {}) => {
+global.forging = (event, ingredients, result, count, options) => {
+  options = options || {};
+
   const recipe = {
     type: "modestmining:forging",
     cooktime: options.cooktime ?? 144,
@@ -185,7 +187,9 @@ global.forging = (event, ingredients, result, count, options = {}) => {
   event.custom(recipe);
 };
 
-global.forgingShaped = (event, pattern, keyMap, result, count, options = {}) => {
+global.forgingShaped = (event, pattern, keyMap, result, count, options) => {
+  options = options || {};
+
   const key = {};
   for (const [symbol, id] of Object.entries(keyMap)) {
     key[symbol] = global.ingredientOf(id);
