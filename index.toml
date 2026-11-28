@@ -2034,7 +2034,7 @@ hash = "794c4ff5bb0a5315c4527cef0a9279cbf723af9871e913598b6b0417cae32abc"
 
 [[files]]
 file = "kubejs/startup_scripts/_globals.js"
-hash = "30179a5f90102cb67bccce552eec90a4f6203f87ee8682c090b11be7b473bd69"
+hash = "2ff1d15e19cdf1a7bcce0775fdc4af321ca257b7d5af1de346467a71c73284c1"
 
 [[files]]
 file = "kubejs/startup_scripts/registry.js"
@@ -2886,7 +2886,7 @@ metafile = true
 
 [[files]]
 file = "mods/redelight-map.pw.toml"
-hash = "270b4b89d06f3ccf99083d82b8cadc9b4e1c2f0edad0a1346f30a1fee9df9335"
+hash = "c2a9d6236c63b9d4b38ecbd330396a5f2c141bebeebde855080bf919ef1e7b97"
 metafile = true
 
 [[files]]
