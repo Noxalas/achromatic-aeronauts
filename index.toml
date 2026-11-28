@@ -6,11 +6,31 @@ hash = "6003299fd97cb6b383ca3df88a2a676c565585799b1e14bb2987617ee189c7c2"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "df3f4efd73f439d693619624140e8c519243ccc29ce6a93cd85dad2f545f5433"
+hash = "0c475cd2f8b5e94b9fdc5a06bf01a6941f65e77c10fc5761ca91d7f17b25e275"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
+
+[[files]]
+file = "config/NoChatReports/NCR-Client.json"
+hash = "edfe78d985fe67dce28104f3d87673e94c89134144451c291ecedcd2e2c3b480"
+
+[[files]]
+file = "config/NoChatReports/NCR-Common.json"
+hash = "0eaad2630bd70ade719f7810e805810ada25379269ea194e43d3eea30c51dec0"
+
+[[files]]
+file = "config/NoChatReports/NCR-Encryption.json"
+hash = "0f61ac30bfc78653a30d715f793e30a6a43d6715106706487efd0aea5d43a84c"
+
+[[files]]
+file = "config/NoChatReports/NCR-ServerPreferences.json"
+hash = "df32843b853e0a493ef3a9b1e39276818294353fbb0d833f7f61e77da0f5bca1"
+
+[[files]]
+file = "config/NoChatReports/README.md"
+hash = "c52b76ccad2bd1063a22c7f6bb9e7c5db6b00fb53a6fd605585972ee0e5fc01f"
 
 [[files]]
 file = "config/abundant_atmosphere-common.toml"
@@ -18,7 +38,7 @@ hash = "f1c06366d3b27a9649e5bde21a96a52f15a7981745a011eeab53fae2e39913fc"
 
 [[files]]
 file = "config/achromatic_aeronauts-client.toml"
-hash = "00e388aac0a8d51a37f07c371723acd47d6470d9d919b5cde5a7d0786a269186"
+hash = "51cd383c37b0a474150ea1e94d65335d27199ffbe26cb97158db1e4eaae628be"
 
 [[files]]
 file = "config/achromatic_aeronauts-common.toml"
@@ -718,7 +738,7 @@ hash = "713f1151e2b8e9f8a8495b2386e22d6dc2babcb179a3ac14f9c2f4aa30afa35c"
 
 [[files]]
 file = "config/fieldguide-server.json"
-hash = "3d0755338e028547e2c5d256d4b29c0276f2777bb64304872622cdc75e789db6"
+hash = "276f951c097d5b51aa337231e1676995303869b33a8ec3821f76c448afaf149b"
 
 [[files]]
 file = "config/figura.json"
@@ -966,7 +986,7 @@ hash = "ce17e22174f8d796e792c87dbe7c2cff8360686edfb59080adf905e26df144ea"
 
 [[files]]
 file = "config/moreculling.toml"
-hash = "78794e29fb9b7b9d340643b62ed78551c11413aa4b4154690857d810a617df16"
+hash = "007ac0620e05d777a38bce9e34c170574dc5b5c02b4fd893c7dd6e751cee309c"
 
 [[files]]
 file = "config/mortaar-server.toml"
@@ -1058,7 +1078,7 @@ hash = "8146b1dd30d431ee47f097c735570229a5e406eea215909de3d481022d4ef542"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "42f191fbb64548d8a27e940486195214b32e361d1378913cb9a0404245ee39ef"
+hash = "72ba0f3f7a4480a4efe8e28611f372de11c5f583dc78346addc263b7d81969b5"
 
 [[files]]
 file = "config/particlerain/config.json"
@@ -1117,6 +1137,10 @@ file = "config/reliable_advancements.json"
 hash = "5045a91490cf618dbb239d2ef4fc523f80cf0ce6827fa628dc622ddb1a4a74e3"
 
 [[files]]
+file = "config/reliable_advancements_layout.json"
+hash = "db3b5350e19a3c4e075facdd6a018bc921e8b55c5efe414e54bc58f867df177e"
+
+[[files]]
 file = "config/reliable_backpacks.json"
 hash = "e4c429c30f11555ab87a28043d0d3a42521301c57081aeb340fecc34392700ea"
 
@@ -1162,7 +1186,7 @@ hash = "6c69039e428dd3b39d2f29c5985f8732155ad2316b404b8dc655edf472397c92"
 
 [[files]]
 file = "config/reliable_remover/removed_items.json"
-hash = "3f07c2721d0015332ac9cc51ecd937c4b37ce96ee896734b34675d7922d1c5aa"
+hash = "73ddca93c5214c75d78a89ff1fcbd7e4e058343b4f4453f7b94fd23743a13508"
 
 [[files]]
 file = "config/reliable_replacer.json"
@@ -1286,7 +1310,7 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
+hash = "ef3242a314c4311b64b88ce016acea790d42a35f7c81f0a02934841e64efcda1"
 
 [[files]]
 file = "config/sodium-shadowy-path-blocks-options.json"
@@ -1453,6 +1477,14 @@ file = "config/trender.json"
 hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
 
 [[files]]
+file = "config/upgrade_aquatic-client.toml"
+hash = "58d2977b5fa4d3db0989e96f0ba8664b8bbc520d24646a0649cf25a4ea59518e"
+
+[[files]]
+file = "config/upgrade_aquatic-common.toml"
+hash = "571e1b1491fa4935d9d0cde152491d82b02007df5e60cdc72c8b98a516cf126e"
+
+[[files]]
 file = "config/usefulluck-server.toml"
 hash = "591bb526808e01826000659b378b016fda6d986782ddd036b934dad8eb0d1cf7"
 
@@ -1522,7 +1554,7 @@ hash = "ea1fa91de03d8f6f3c36b0c6cef77375a8365790ac0acb63fd558643d54d677f"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "b955d62edee818519518dd71e5beb64e3fde910683c6716b0deb4420a470fc5b"
+hash = "21fa0c21f15ac20bfe584b810cd9bd4949a2412151c6e8122dda289e12fe2ac2"
 
 [[files]]
 file = "config/zipline.json"
@@ -1966,7 +1998,7 @@ hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
 [[files]]
 file = "kubejs/server_scripts/misc.js"
-hash = "9309784bbc1bdee1344e95d68d1d2f81ad6e4e0cbc241c552ff1e5cef1ba190e"
+hash = "dd043559cd1916cee6ca6bd5257ff87f5dff0a4c875ca557380cf15b243d08f4"
 
 [[files]]
 file = "kubejs/server_scripts/progression/armor.js"
@@ -1974,7 +2006,7 @@ hash = "a5b7523c75c030bace86ef304ab33ded37a7ee0c615333888c2ca4e458bab93a"
 
 [[files]]
 file = "kubejs/server_scripts/progression/bronze.js"
-hash = "04d02200c2d683e7315d093d03d407d5cd9154c1e0469e4f2fefd0d4de3b33b8"
+hash = "79aada8b845d346ad9609009647686723b376a7c72a35044159aec079587aece"
 
 [[files]]
 file = "kubejs/server_scripts/progression/common_metals.js"
@@ -2018,7 +2050,7 @@ hash = "7d47482cb34874b33cf9b5742219e6d6231ad77c4195978a3d75f8aa1a622fe8"
 
 [[files]]
 file = "kubejs/server_scripts/tech/create.js"
-hash = "347062eb89efa6fe023beb77f2494708e037ba8956b27a2ab09fca14555b1305"
+hash = "882454f3c51c381efbfb71ae18cdac23a23fdafeba58a99a234631c2bb0e2be2"
 
 [[files]]
 file = "kubejs/server_scripts/tech/photography.js"
@@ -2051,7 +2083,7 @@ metafile = true
 
 [[files]]
 file = "mods/achromatic-aeronauts.pw.toml"
-hash = "fa9a0086f43b3a6d3e4e02d6d011b5ba0351d0911462f6af6d4046d870d1f780"
+hash = "4d9ae7e145dbb6ecf393b7bf760c1b22810f30296922de658c6cffae224e35e1"
 metafile = true
 
 [[files]]
