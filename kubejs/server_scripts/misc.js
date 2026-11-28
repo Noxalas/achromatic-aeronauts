@@ -12,9 +12,9 @@ ServerEvents.recipes((event) => {
     global.compress(event, "achromatic_aeronauts:raw_tin", "achromatic_aeronauts:raw_tin_block");
 
     global.swapInput(event, "supplementaries:bubble_blower", "iron_ingot", tin);
-    global.swapInput(event, "supplementaries:bubble_blower", "iron_nugget", "wayfarer_core:tin_nugget");
+    global.swapInput(event, "supplementaries:bubble_blower", "iron_nugget", "achromatic_aeronauts:tin_nugget");
     global.swapInput(event, "supplementaries:lunch_basket", "bamboo", tin);
-    global.swapInput(event, "supplementaries:lunch_basket", "#wool_carpets", "wayfarer_core:spoon");
+    global.swapInput(event, "supplementaries:lunch_basket", "#wool_carpets", "manual_labour:ladle");
 });
 
 LootJS.modifiers((event) => {

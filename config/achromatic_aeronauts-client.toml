@@ -1,5 +1,8 @@
-distantRendering = true
+distantRendering = false
 # Default: 96
 # Range: 64 ~ 128
 distantRenderDistance = 64
 doubleTapSprint = true
+renderAirEmptyBubbles = true
+playBubblePopSound = true
+playBubblePopSoundOutsideLiquid = true

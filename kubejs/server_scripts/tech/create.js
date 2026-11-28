@@ -138,7 +138,7 @@ ServerEvents.recipes((event) => {
 
     global.reshaped(event, "create:filter", ["SCS", "SCS", "SCS"], {
         C: "farmersdelight:canvas",
-        S: "#wayfarer:generic_metal_nugget",
+        S: "#achro:generic_metal_nugget",
     }, "create:crafting/kinetics/filter");
 
     global.reshaped(event, "simulated:physics_assembler", ["IRI", "PSP", "IGI"], {
@@ -287,7 +287,7 @@ ServerEvents.recipes((event) => {
     //         group: "material_list",
     //         ingredients: [{ item: "create:schematic" }, { item: target }],
     //         result: { id: target, count: 1 },
-    //     }).id(`wayfarer:material_list_${target.split(":").pop()}`);
+    //     }).id(`achro:material_list_${target.split(":").pop()}`);
     // });
 });
 

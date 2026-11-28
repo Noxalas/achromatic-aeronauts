@@ -427,14 +427,14 @@
             "caverns_and_chasms:copper_nugget",
             "create:copper_nugget"
         ],
-        "replace_with": "wayfarer_core:copper_nugget"
+        "replace_with": "achromatic_aeronauts:copper_nugget"
     },
     {
         "action": "remove",
         "items": [
             "caverns_and_chasms:silver_nugget"
         ],
-        "replace_with": "wayfarer_core:silver_nugget"
+        "replace_with": "achromatic_aeronauts:silver_nugget"
     },
     {
         "action": "remove",

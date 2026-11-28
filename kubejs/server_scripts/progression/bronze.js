@@ -2,7 +2,7 @@ ServerEvents.recipes((event) => {
   const bronze = "achromatic_aeronauts:bronze_ingot";
 
   global.compress(event, "achromatic_aeronauts:bronze_nugget", bronze);
-  global.compress(event, bronze, "achromatic_aeronauts:bronze_block");
+  // global.compress(event, bronze, "achromatic_aeronauts:bronze_block");
 
   global.reshaped(event, "create:copper_diving_helmet", ["BBB", "CHC", "GGG"], {
     C: "copper_ingot",
@@ -14,7 +14,8 @@ ServerEvents.recipes((event) => {
   global.reshaped(event, "create:copper_backtank", ["LCL", "BRB", " B "], {
     C: "create:cogwheel",
     B: bronze,
-    R: "achromatic_aeronauts:bronze_block",
+    // R: "achromatic_aeronauts:bronze_block",
+    R: "minecraft:copper_block",
     L: "create:andesite_alloy",
   }, "create:crafting/appliances/copper_backtank");
 
@@ -30,7 +31,7 @@ ServerEvents.recipes((event) => {
     L: "leather_helmet",
   });
 
-  ["sword", "shovel", "pickaxe", "axe", "knife"].forEach((tool) => {
+  ["sword", "shovel", "pickaxe", "axe"].forEach((tool) => { //TODO: Add knife
     event.shaped(`achromatic_aeronauts:bronze_${tool}`, global.toolPatterns[tool], {
       C: bronze,
       S: "stick",
