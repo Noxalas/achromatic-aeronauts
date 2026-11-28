@@ -1,14 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = ".nojekyll"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "Dockerfile"
-hash = "dbbf80d800b0c163dce6952a523b17b1f9104b39ad89695de4cc17cbe1cb501f"
-
-[[files]]
 file = "config/CoroUtil/General.toml"
 hash = "6003299fd97cb6b383ca3df88a2a676c565585799b1e14bb2987617ee189c7c2"
 
@@ -53,10 +45,6 @@ file = "config/alltuttasneeds-client.toml"
 hash = "1ccc8b6d20171edb8a9ad33960cde6e60042d62d24bd9e60211a80d8f85d2d33"
 
 [[files]]
-file = "config/alltuttasneeds-common-1.toml.bak"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
 file = "config/alltuttasneeds-common.toml"
 hash = "700eb79961e8bb6a51f23d57ec8f26d00f110d097a18bd22fac8b4effa21c3a5"
 
@@ -67,10 +55,6 @@ hash = "43e95c90adb98a4d84e2e32298927e8e69c160134d1b8e01219096a5a4c16416"
 [[files]]
 file = "config/almanac/almanac.json5"
 hash = "74f858bad679e77d95b71631286b01564f116c65da8b2e1ab889099f03cae0d7"
-
-[[files]]
-file = "config/amendments-client-1.toml.bak"
-hash = "0b4257ba820a438b3d94ecadb86559109dd9a589d1fbce268f3e1fdb7a179c91"
 
 [[files]]
 file = "config/amendments-client.toml"
@@ -443,26 +427,6 @@ hash = "c4d0396bb7394dbd63a9a77fb20889341e375d4090e825bfb3cc2d916d7d82a7"
 [[files]]
 file = "config/ars_nouveau/rewind.toml"
 hash = "cfba46b855cf3bef2c4792b313eb9bdfc28ecdf29792ab8996fb44840d8b3009"
-
-[[files]]
-file = "config/ars_nouveau/search_index/_2.cfe"
-hash = "d2503950741dc6b751984337c6aea22581710273adcfcc3ec886bfe2bb90cb33"
-
-[[files]]
-file = "config/ars_nouveau/search_index/_2.cfs"
-hash = "f3e5e8d728ed407b3f3467592cdd2b6c15a105a0695b1132d8f1f017d6593edd"
-
-[[files]]
-file = "config/ars_nouveau/search_index/_2.si"
-hash = "f3f3e82100e8520671d0c4a0bedd1802a54744ceff6a33f1d42cad3f0cdcc505"
-
-[[files]]
-file = "config/ars_nouveau/search_index/segments_3"
-hash = "b17f2a7c3ae95223ae19ae94677dff2c06cb2d97c8edc0f0e928be2ecc77096f"
-
-[[files]]
-file = "config/ars_nouveau/search_index/write.lock"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/ars_nouveau/wololo.toml"
@@ -949,10 +913,6 @@ file = "config/lmft.json"
 hash = "2db3ac5121e652fc89122055e032f034f433fe4764acb2e93af9c88848267178"
 
 [[files]]
-file = "config/lowdoltenuine-common-1.toml.bak"
-hash = "8c63e50e14aed80ede0aa3ff88ab090c589a8a0045e8b3c4c1e7aa148cdf16b8"
-
-[[files]]
 file = "config/lowdoltenuine-common.toml"
 hash = "baff1580d73ddccb982958b48eb10a3e860b3f9b33c929a82fba87c3b6642b39"
 
@@ -1165,10 +1125,6 @@ file = "config/reliable_recipes.json"
 hash = "2020f8b35a922bdfb9623f24ce51139e48098fd0b8781cf3d6a28e961cef96f7"
 
 [[files]]
-file = "config/reliable_recipes/recipe_example.json.disabled"
-hash = "af826675564e0dda33c13a32643e0e3a9c02cf7b325b88478c939dc832afe2af"
-
-[[files]]
 file = "config/reliable_recount.json"
 hash = "deaaa77988d454cd521d33a3e7858f7a4a38e1cae4354101012e543b4b61d936"
 
@@ -1255,22 +1211,6 @@ hash = "799f7520359aa1751d518111da9cc77f8217442eabfbb6f21c7cc23b1619a7e1"
 [[files]]
 file = "config/scholar-common.toml"
 hash = "47705e0f5fd17c7ae719270878b5f701c846fd28e289755bd9d13153b9e82386"
-
-[[files]]
-file = "config/screenshot_viewer-client-1.toml.bak"
-hash = "6db46b1577dd78efdbc64a476bd0c1c8f5843a6aac8898420f126cc625417448"
-
-[[files]]
-file = "config/screenshot_viewer-client-2.toml.bak"
-hash = "6db46b1577dd78efdbc64a476bd0c1c8f5843a6aac8898420f126cc625417448"
-
-[[files]]
-file = "config/screenshot_viewer-client-3.toml.bak"
-hash = "6db46b1577dd78efdbc64a476bd0c1c8f5843a6aac8898420f126cc625417448"
-
-[[files]]
-file = "config/screenshot_viewer-client-4.toml.bak"
-hash = "6db46b1577dd78efdbc64a476bd0c1c8f5843a6aac8898420f126cc625417448"
 
 [[files]]
 file = "config/screenshot_viewer-client.toml"
@@ -1405,22 +1345,6 @@ file = "config/sounds/world.json"
 hash = "f8f1818ba5c8887bd01973839f9a413c1232cc1a1c4be7e5c72250ff2af042e7"
 
 [[files]]
-file = "config/spark/activity.json"
-hash = "3ef25c055b2f6449b8d10d38b44300258745a63a1b192f3d8a3dc5380a0bf25a"
-
-[[files]]
-file = "config/spark/config.json"
-hash = "992ba9f3a4a7ce3de112eb95575328956fdc3ce6781c455ebce7b23db7e7da42"
-
-[[files]]
-file = "config/spark/tmp-client/about.txt"
-hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
-
-[[files]]
-file = "config/spark/tmp/about.txt"
-hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
-
-[[files]]
 file = "config/spawn-client.toml"
 hash = "a46f16c49f94ffe1548c476812702d21dd27e1765782ab9c5869595f57794326"
 
@@ -1437,16 +1361,8 @@ file = "config/spelunkery-common.toml"
 hash = "d0e58947a3b9803a3cea95fa1e0f1b567c595f18fb262969f40973aeda2eca54"
 
 [[files]]
-file = "config/spicedcider-client-1.toml.bak"
-hash = "5c014870c5290968088dd3842bf4d112a68c89f089fea70b51bbc68b0cb9618e"
-
-[[files]]
 file = "config/spicedcider-client.toml"
 hash = "efa1658c0427bf070e4e134115d6bc621e3bca6ff231e84fc308739a36334293"
-
-[[files]]
-file = "config/spicedcider-common-1.toml.bak"
-hash = "365825a1a4d7c22aab6d05deff49f8eac4e3b293c163d3c140dfda69f666a1e2"
 
 [[files]]
 file = "config/spicedcider-common.toml"
@@ -1477,16 +1393,8 @@ file = "config/subtle_name_tags-client.toml"
 hash = "56af425d93fe446c09b45dbfa55a4912b8e7fed681cd49d08000faeffba391c3"
 
 [[files]]
-file = "config/supplementaries-client-1.toml.bak"
-hash = "e1a94a638e52b0f143c9bf456351de09a050a234cfcd29783461f0b81fa6d51c"
-
-[[files]]
 file = "config/supplementaries-client.toml"
 hash = "e901c5c0af103cc283ac9e1012f63b4b3933efdc3ad2f39b4a56b410bae39b3b"
-
-[[files]]
-file = "config/supplementaries-common-1.toml.bak"
-hash = "0e79a222c7ba3176d6738337aa1339823eaeca0d5cf2341053982ffdf8755646"
 
 [[files]]
 file = "config/supplementaries-common.toml"
@@ -1561,30 +1469,6 @@ file = "config/vista-common.toml"
 hash = "95f55c4e2b084ed7dea916215e65d832a2e24968bebdb6472bf19982a67363c8"
 
 [[files]]
-file = "config/voicechat/category-volumes.properties"
-hash = "3747c48bcb3a60834f88f056ee9b3a025153b11f6ca88652b4bddebb77cea009"
-
-[[files]]
-file = "config/voicechat/player-volumes.properties"
-hash = "cd385ca1eeda4df612631e2713cc6d503793157ef8bd5518d736429e6c1ae474"
-
-[[files]]
-file = "config/voicechat/translations.properties"
-hash = "b258a94a5ed60fbf93b66c452c3d6e36b044f630741f90e5b13852a4805b235e"
-
-[[files]]
-file = "config/voicechat/username-cache.json"
-hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
-
-[[files]]
-file = "config/voicechat/voicechat-client.properties"
-hash = "1b30b88c89417a2239f1e9255e92d0d63f2e5d77909b4f29d182669284fc43ce"
-
-[[files]]
-file = "config/voicechat/voicechat-server.properties"
-hash = "029d2648e29b36e77319b7d953493f7b1162deb0119dce47d8abe21bf24b716a"
-
-[[files]]
 file = "config/wakes-client.toml"
 hash = "d8eb0ca028ca4f8402fa37fa5eba951e01c77db79e6cc91d03ba501a175ebd0d"
 
@@ -1645,24 +1529,8 @@ file = "config/zipline.json"
 hash = "4fb3295c86b7949037955aaf15f09f0daad1b436b7c2316f6b38ccb603b089b8"
 
 [[files]]
-file = "custom-jars/achromatic_aeronauts-0.0.3.jar"
-hash = "7b71aa3742b219b9acb195618fd2c49d893ba47f3f7b546b102e11abfb089b0f"
-
-[[files]]
-file = "custom-jars/nametaginteraction-1.0.0.jar"
-hash = "7adf22c1d2e8e552923773c6d092d8c5f7d5f0a3ac904201b8589647773ef26f"
-
-[[files]]
 file = "defaultconfigs/biolith/general.json"
 hash = "7f1e58be2cf7db18181869804bb09823ee93a4ea863d560036e8a05954bcf806"
-
-[[files]]
-file = "fieldguide_cache/cache_format"
-hash = "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683"
-
-[[files]]
-file = "fieldguide_cache/spawn/textures/fieldguide/entries/block_spawn_short_windswept_grass_grid.png"
-hash = "cdd5687d4048a4c13c7b82a1d1880f61dece10c999f139f6f9d90e1a836577bf"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -2255,10 +2123,6 @@ metafile = true
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
 metafile = true
-
-[[files]]
-file = "mods/better-safe-bed.pw.toml.disabled"
-hash = "92ce8c9889afb7ba45b76ebf61845888578773523f55f2f64befc37debb93051"
 
 [[files]]
 file = "mods/betterdays.pw.toml"
@@ -3261,10 +3125,6 @@ hash = "408665374667fb701ab880ed3ba4c24ea7439b9262220784df9236346b5c6cb7"
 metafile = true
 
 [[files]]
-file = "mods/thief.pw.toml.disabled"
-hash = "5e0c24d304c5109bce5f077812bb69cef7cb3d042506284644b7230760ab557d"
-
-[[files]]
 file = "mods/tide.pw.toml"
 hash = "7b4d98d9a07495eb4c8e7181a6fbff38ffed9cec7995104937cd17b764dcd9e0"
 metafile = true
@@ -3463,11 +3323,3 @@ metafile = true
 file = "resourcepacks/supplementaries-touch-ups.pw.toml"
 hash = "c028ed0a5225a17329df868f657238083c8611212d4a310f4a69d897358a351f"
 metafile = true
-
-[[files]]
-file = "tasks/20261028-215748.md"
-hash = "f23c688c5ebe268cc73a0164b42217e99ecde5efe119c55d3b87cf3716a4a647"
-
-[[files]]
-file = "tasks/20261029-033410.md"
-hash = "e5097f26ea46f8f5cbfa9c1684f0c6aa73b6e337aa1c76bbe71cd0615a6d1658"
