@@ -170,6 +170,46 @@ global.kilnBaking = (event, input, result, count) => {
 //     });
 // };
 
+global.forging = (event, ingredients, result, count, options = {}) => {
+  const recipe = {
+    type: "modestmining:forging",
+    cooktime: options.cooktime ?? 144,
+    ingredients: ingredients.map((id) => global.ingredientOf(id)),
+    result: count > 1 ? { count: count, id: result } : { id: result },
+  };
+
+  if (options.fuel) {
+    recipe.fuel = global.ingredientOf(options.fuel);
+  }
+
+  event.custom(recipe);
+};
+
+global.forgingShaped = (event, pattern, keyMap, result, count, options = {}) => {
+  const key = {};
+  for (const [symbol, id] of Object.entries(keyMap)) {
+    key[symbol] = global.ingredientOf(id);
+  }
+
+  const recipe = {
+    type: "modestmining:forging_shaped",
+    cooktime: options.cooktime ?? 144,
+    key: key,
+    pattern: pattern,
+    result: count > 1 ? { count: count, id: result } : { id: result },
+  };
+
+  if (options.category) {
+    recipe.category = options.category;
+  }
+
+  if (options.fuel) {
+    recipe.fuel = global.ingredientOf(options.fuel);
+  }
+
+  event.custom(recipe);
+};
+
 global.withoutCount = (output) => output.replace(/^\d+x /, "");
 
 global.removeIds = (event, ids) => {

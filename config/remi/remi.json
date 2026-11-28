@@ -1,8 +1,8 @@
 {
   "enableCreativeModeTabs": true,
-  "creativeTabSidebarTarget": "INDEX",
-  "creativeTabTheme": "SYNCED",
-  "tabAlignment": "STRETCH",
+  "creativeTabSidebarTarget": "RIGHT",
+  "creativeTabTheme": "VERTICAL",
+  "tabAlignment": "START",
   "verticalTabsWidth": 28,
   "verticalTabsHeight": 24,
   "horizontalTabsWidth": 22,

@@ -3266,6 +3266,11 @@ hash = "45a47531d9a4ce40092aaf22284ef4aa04e3049561c9b82bdf6fbbb790bcc0e9"
 metafile = true
 
 [[files]]
+file = "mods/upgrade-aquatic.pw.toml"
+hash = "09bbef89f8f99a1d499e60f4973cca3c46ccb0bf54eeb89723e7af5c739310eb"
+metafile = true
+
+[[files]]
 file = "mods/useful-luck.pw.toml"
 hash = "2a485dea96233287c522796bef0330d332cbad778e2ba8043c477564e466cd64"
 metafile = true
