@@ -2588,6 +2588,11 @@ hash = "570ab6eb7be33c305979aa1982e9410e9060d804396decf3859aade3be2ccc3a"
 metafile = true
 
 [[files]]
+file = "mods/irons-artifice.pw.toml"
+hash = "536b76de549036e2dfe6d159d84427eae3a50c7e7466bf181b91deeb21a2ef8f"
+metafile = true
+
+[[files]]
 file = "mods/irons-lib.pw.toml"
 hash = "8941da7290825037921249274369a39440567f667df2eead412cf54423168f7e"
 metafile = true
