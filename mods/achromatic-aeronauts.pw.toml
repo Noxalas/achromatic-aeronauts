@@ -5,4 +5,4 @@ side = "both"
 [download]
 url = "https://noxalas.github.io/achromatic-aeronauts/custom-jars/achromatic_aeronauts-0.0.3.jar"
 hash-format = "sha256"
-hash = "2744489a7544029c85f4d9ce9fef80e8b386d0cce36851ef3a076246427371ba"
+hash = "f60c2bf385b427c32bbbd214a1f80f9696863cde0fc59463c0f13ce89744e8ea"
