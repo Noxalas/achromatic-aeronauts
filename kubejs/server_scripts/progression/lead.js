@@ -6,7 +6,7 @@ ServerEvents.recipes((event) => {
   global.compress(event, "achromatic_aeronauts:raw_lead", "achromatic_aeronauts:raw_lead_block");
 
   event.remove({id: "create:wrench"})
-  event.reshaped(event, "create:wrench", ["LL", "R ", "S "], {
+  global.reshaped(event, "create:wrench", ["LL", "R ", "S "], {
     L: lead,
     R: "achromatic_aeronauts:rubber",
     S: "stick",

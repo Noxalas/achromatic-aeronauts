@@ -2,3 +2,11 @@
 # Default: 500
 # Range: 1 ~ 10000
 maxItemEntities = 500
+#The amount of Ars mana each energy point in Modest Meals is worth
+# Default: 25.0
+# Range: 1.0 ~ 10000.0
+arsManaPerStamina = 25.0
+#The amount of Irons mana each energy point in Modest Meals is worth
+# Default: 25.0
+# Range: 1.0 ~ 10000.0
+ironsManaPerStamina = 25.0

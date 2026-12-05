@@ -2358,6 +2358,11 @@ hash = "1ef04db1288870e79ff7323694ac3fb96560d86f11dff63d12673b241e99f74f"
 metafile = true
 
 [[files]]
+file = "mods/diagonal-fences.pw.toml"
+hash = "632743d54d410c8b78fb92c94d8f3bb6a7a3faed45171f91e554877f94f82163"
+metafile = true
+
+[[files]]
 file = "mods/dimensional-tears.pw.toml"
 hash = "1a8ad607578c4a2aeb870dec14499267ebcedf7a8f196a4a4b4012134d58c7cc"
 metafile = true
@@ -2513,6 +2518,11 @@ hash = "35779b39ddc06059ec483b33de2ecfdc3adb95c0a49e69b6701fb0024827e2f5"
 metafile = true
 
 [[files]]
+file = "mods/get-over-it.pw.toml"
+hash = "814316999c5f638f73a60ca29c7fa16a33da7e272bdf41a90c1b7f0011d51c06"
+metafile = true
+
+[[files]]
 file = "mods/glows.pw.toml"
 hash = "29212d323c3997d13f47dfe86500095f09c478855e9f9ea20e8d7285305006fe"
 metafile = true
@@ -2530,11 +2540,6 @@ metafile = true
 [[files]]
 file = "mods/harvest-with-ease.pw.toml"
 hash = "1e5b320ad839b14df9754644d36a10bc745bf165da797b9b195136ee6b1f06a7"
-metafile = true
-
-[[files]]
-file = "mods/heart_crystals.pw.toml"
-hash = "69f8be0a870920684bda405043544e2ba0b2dc9376aebce8c434ecc5b33509fb"
 metafile = true
 
 [[files]]
@@ -3110,6 +3115,11 @@ metafile = true
 [[files]]
 file = "mods/stormies-spiders.pw.toml"
 hash = "7eb4975c58555111a7ddbc2d01b5d55a51585bf55b0145a6de1b6d90ef1a056c"
+metafile = true
+
+[[files]]
+file = "mods/structurify.pw.toml"
+hash = "525721054a6788dfeb36276dee55100414b265a60b9bce655612930ad3705d15"
 metafile = true
 
 [[files]]

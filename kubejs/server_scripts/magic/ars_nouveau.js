@@ -8,6 +8,6 @@ ServerEvents.recipes((event) => {
         "ars_nouveau:crush",
         "ars_nouveau:scry_ritual",
         "ars_nouveau:alarkinos",
-        "ars_nouveau:apparatus_enchanting",
+        "ars_nouveau:apparatus_enchanting"
     ].forEach((type) => event.remove({ type: type }));
 });

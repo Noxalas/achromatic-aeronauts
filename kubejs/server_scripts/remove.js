@@ -8,9 +8,8 @@ ServerEvents.recipes((event) => {
         "mace",
         "shield_decoration",
         "horseman:copper_horn",
-        "supplementaries:suspicious_gravel",
-        // "ars_nouveau:enchanting_apparatus",
-        // "ars_nouveau:armor_upgrade",
-        // "ars_nouveau:imbuement",
+        "supplementaries:suspicious_gravel"
     ]);
+
+
 });
