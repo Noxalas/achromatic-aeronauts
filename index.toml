@@ -2436,6 +2436,11 @@ hash = "4c16ee75d3b04443e96d854eec79344293963e9f4beaaf8e7215023e8ef53b88"
 metafile = true
 
 [[files]]
+file = "mods/dashpanels.pw.toml"
+hash = "ddf0cd016b63954828035c8d0d104e01a90ea8cec9e7d4c45cfbdf4fcc222b69"
+metafile = true
+
+[[files]]
 file = "mods/death-knell.pw.toml"
 hash = "655151834047a858a6b8927c59f1ea5247b2d23c09df1ab21df3ad47376b5ede"
 metafile = true
@@ -3288,11 +3293,6 @@ metafile = true
 [[files]]
 file = "mods/scaffolding-drops-nearby.pw.toml"
 hash = "a8142860ee2d694bf63d4aabc1b490e97d14afd8ad0a851e95302da85fbd9fa2"
-metafile = true
-
-[[files]]
-file = "mods/scalablelux.pw.toml"
-hash = "9d9330972174ff5c68779f15ecd7023b357eb2e0a5bdc99b63ca7768e90616f1"
 metafile = true
 
 [[files]]
