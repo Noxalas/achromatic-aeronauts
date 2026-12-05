@@ -1,13 +1,13 @@
 name = "Cider Core"
-filename = "spicedcider-5.0.1.jar"
+filename = "spicedcider-5.1.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Fg6qWws8/versions/9h1cyC67/spicedcider-5.0.1.jar"
+url = "https://cdn.modrinth.com/data/Fg6qWws8/versions/s38OpPNe/spicedcider-5.1.0.jar"
 hash-format = "sha512"
-hash = "33dd9a6be21da9e96b9903687d693a83bcbdeb5f155fdb1eb22dc3c08144bbbef28aac8ca6233e374921c61b4918f01bd26f34cd43ffa81eb96053e6dfa7120a"
+hash = "7b038166579a9d34e1e73c5d51d5e5aee0fcfdb9a6b3ebea5eee87f68825e6c1c114a874300865c6145f5d0c467c57ca5bf14f484af80556b21cf1d4dcf39980"
 
 [update]
 [update.modrinth]
 mod-id = "Fg6qWws8"
-version = "9h1cyC67"
+version = "s38OpPNe"

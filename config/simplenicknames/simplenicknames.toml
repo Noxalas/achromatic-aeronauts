@@ -36,6 +36,8 @@ miniMessageFormattingPreset = "NONE"
 # A regex that nicknames must match to be valid. Leave empty to disable.
 # For example, to only allow letters, numbers and underscores use "[a-zA-Z0-9_]*".
 nicknameRegex = ""
+# How names are shown on supported Minimaps (e.g. JourneyMap).
+nameFormatMinimap = "$NICKNAME"
 
 # Konfig internal metadata. Safe to ignore.
 [__konfig]

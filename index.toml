@@ -2317,7 +2317,7 @@ metafile = true
 
 [[files]]
 file = "mods/cider-core.pw.toml"
-hash = "f4e5353f50bd0044bcc047f72b64790b9662e70aa627121444a80c2aacb353f0"
+hash = "d94e6c6320ee476cabe7efe5366a465ed8d58eb3e98aa55886b323313a954bf8"
 metafile = true
 
 [[files]]
@@ -3613,6 +3613,11 @@ metafile = true
 [[files]]
 file = "mods/vista_tv.pw.toml"
 hash = "dd13669d249e3618292a99bb93ca6d2e8b8302d1d2ff8e3e23645e367837821a"
+metafile = true
+
+[[files]]
+file = "mods/voxy.pw.toml"
+hash = "1b15aa249e728fe7af88899bfa08ca4a7a629b0f440750138f74a9b36c607292"
 metafile = true
 
 [[files]]
