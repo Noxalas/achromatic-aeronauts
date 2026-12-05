@@ -1,0 +1,13 @@
+name = "Refield"
+filename = "field-neoforge-1.21.1-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nnkqwYKH/versions/7QfpwweY/field-neoforge-1.21.1-1.1.2.jar"
+hash-format = "sha512"
+hash = "089d02813ac5c418523f5349bc11569cf96252f20fe81d5ebd96a6fd9fd130f7d8981548858a184e2a49e8cdf028c57a86ecbac22ef80458e1ceb0531f7098c6"
+
+[update]
+[update.modrinth]
+mod-id = "nnkqwYKH"
+version = "7QfpwweY"

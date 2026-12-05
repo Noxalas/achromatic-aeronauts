@@ -1,0 +1,13 @@
+name = "Zombie Improvements"
+filename = "zombieimprovements-neoforge-1.2.3+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1NeE16sL/versions/EklyZCQ1/zombieimprovements-neoforge-1.2.3%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "98d706fade211a087cf7e857914f85f98bc55b4d94d6107452cfd129a20d9241858b2e9e3e707faf9828ef04fdefba7d192567d31fc3a21dcb0e5cfd0ee316ae"
+
+[update]
+[update.modrinth]
+mod-id = "1NeE16sL"
+version = "EklyZCQ1"

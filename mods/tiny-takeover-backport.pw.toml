@@ -1,0 +1,13 @@
+name = "Tiny Takeover Backport"
+filename = "tiny_takeover_backport-neoforge-1.21.1-1.8.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/F4TmfqsY/versions/Yvtqssut/tiny_takeover_backport-neoforge-1.21.1-1.8.3.jar"
+hash-format = "sha512"
+hash = "13250f2787c28c847d5f3b9b58844f8d6a4a49675ef3ce03ad057550c59eb57483c92ba74502e0d7c36cc96c5ef4e9e3a944ac224eba7d5cb62b9d38357669cf"
+
+[update]
+[update.modrinth]
+mod-id = "F4TmfqsY"
+version = "Yvtqssut"

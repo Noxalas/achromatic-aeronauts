@@ -1,0 +1,13 @@
+name = "Reliable Gliders"
+filename = "reliable_gliders-2.1.1+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pVIWsXir/versions/kfWT82Xq/reliable_gliders-2.1.1%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "0fdbe45c7f5b91be434f2a1f7f7597c4e35a922dfb5ffe4429c89559091214667c5ec706e9869192447d003a2eb383fbb9b70fcdb9e6cea1f4f26cc6b89d77b1"
+
+[update]
+[update.modrinth]
+mod-id = "pVIWsXir"
+version = "kfWT82Xq"
