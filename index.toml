@@ -3086,6 +3086,11 @@ hash = "904c4adb3f8087a2c5381efd5d210183484934540372a5c839ab4790325e5cff"
 metafile = true
 
 [[files]]
+file = "mods/packdev-toolkit.pw.toml"
+hash = "7218344a264052ddbed96ece4e08a686d865409af92de11bf15f92dc2ddad27c"
+metafile = true
+
+[[files]]
 file = "mods/packet-fixer.pw.toml"
 hash = "84cb0dcad9ac46d22adba4fb7924951affa6ac5e46027a3b25fa9a0db8d91b2b"
 metafile = true

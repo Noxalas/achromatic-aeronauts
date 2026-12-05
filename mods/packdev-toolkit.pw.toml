@@ -1,0 +1,13 @@
+name = "Packdev Toolkit"
+filename = "packdev_toolkit-neoforge-1.21.1-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FD6cyuqK/versions/9chnkKW9/packdev_toolkit-neoforge-1.21.1-2.1.0.jar"
+hash-format = "sha512"
+hash = "268d67d3898f127740eac9aaa5257a34294cf16bb1d400b0384204a351a423fcb7e75f71748eb7ee099f743faa01110880b4773ae5e26b2954c8c792b8a7acd7"
+
+[update]
+[update.modrinth]
+mod-id = "FD6cyuqK"
+version = "9chnkKW9"
