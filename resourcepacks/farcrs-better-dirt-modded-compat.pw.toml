@@ -3,11 +3,11 @@ filename = "Farcrs Better Dirt - Modded Compat.zip"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/JdCxKRxl/versions/NHp5U1ki/Farcrs%20Better%20Dirt%20-%20Modded%20Compat.zip"
+url = "https://cdn.modrinth.com/data/JdCxKRxl/versions/5trvJpm8/Farcrs%20Better%20Dirt%20-%20Modded%20Compat.zip"
 hash-format = "sha512"
-hash = "b66ab00593591bff9d2ae56da91156b9a53182cb773bd7371067dff95e5a1fdf192c378549b0e6b85c7f13fc86d565c9069a7ac8148a4a89d76b910963b90594"
+hash = "0937efe99fbcb1abb324c4a8644f6c877d369dfdb82eacd3e38ca723391aa890d9737680fe5eef1e950282a309b57ffc293c4779a3b53f8dbfd383588e63e18c"
 
 [update]
 [update.modrinth]
 mod-id = "JdCxKRxl"
-version = "NHp5U1ki"
+version = "5trvJpm8"

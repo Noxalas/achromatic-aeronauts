@@ -1,13 +1,13 @@
 name = "Modest Meals"
-filename = "modest_meals-3.3.1+1.21.1-neoforge.jar"
+filename = "modest_meals-3.9.0+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/93YCaBJj/versions/ikIpPX2Z/modest_meals-3.3.1%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/93YCaBJj/versions/Y4AA37Gq/modest_meals-3.9.0%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "74d256f866188dac0d931b5fb80e19d44ce96b9d909a0087a7a3f12cfc9380a6721ef86e2edcbde3c78566ae4115f938e71f29f31a342021306b5c59167a6487"
+hash = "b89f2c09e9474ead8b2ac61dd0d0ec16f9bca8f9cd7d6bd74fce16b8629a91aa36b8d218124b5ce0ee7b54b9699fb69c3f0ec568540ab53311d786fedd95bf9c"
 
 [update]
 [update.modrinth]
 mod-id = "93YCaBJj"
-version = "ikIpPX2Z"
+version = "Y4AA37Gq"

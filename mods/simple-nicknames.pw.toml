@@ -1,13 +1,13 @@
 name = "Simple Nicknames"
-filename = "simplenicknames-1.21.1-neoforge-0.8.2.jar"
+filename = "simplenicknames-1.21.1-neoforge-0.9.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/EmdnQtis/versions/cyGQnRYo/simplenicknames-1.21.1-neoforge-0.8.2.jar"
+url = "https://cdn.modrinth.com/data/EmdnQtis/versions/nSROHseE/simplenicknames-1.21.1-neoforge-0.9.0.jar"
 hash-format = "sha512"
-hash = "a112ea18f8a880120e44599272d3303dafb76b5b12114c5dbf5eeb2ea987e3d3f3a2ad929a43dac6ccc919af7698a80aed42994a6df47bb9d7ea0142346a0edc"
+hash = "f7554fd44dc25bcbc13af58149db6d4ee7a6eaea384b731c49f357cdca2a86431de2fa034f4283ab1fc5ee3c5a087c5aec165ca58e9ff12924ace0dee8935a76"
 
 [update]
 [update.modrinth]
 mod-id = "EmdnQtis"
-version = "cyGQnRYo"
+version = "nSROHseE"

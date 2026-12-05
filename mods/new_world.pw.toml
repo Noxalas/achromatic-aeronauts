@@ -1,13 +1,13 @@
 name = "NewWorld"
-filename = "newworld-neoforge-1.21.1-1.7.3.jar"
+filename = "newworld-neoforge-1.21.1-2.0.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/8XpQehpK/versions/9IEzYCTx/newworld-neoforge-1.21.1-1.7.3.jar"
+url = "https://cdn.modrinth.com/data/8XpQehpK/versions/3Eg8BjYh/newworld-neoforge-1.21.1-2.0.1.jar"
 hash-format = "sha512"
-hash = "a457733b33ac2e4976b5cab570dd7144cbb460a522179747f9e634c2f93a4b821b49d84a976dd1875318e65657d939d8f34fd11d100de5a0eb13f6a54599bc33"
+hash = "5a4f60efc0384571792cb79237178fd0de03a20aa586fe9a129c721763d94345cb6e823b22b19a6521446d71b92794a6c0b8423043e30880aa755b4b70b7550d"
 
 [update]
 [update.modrinth]
 mod-id = "8XpQehpK"
-version = "9IEzYCTx"
+version = "3Eg8BjYh"
